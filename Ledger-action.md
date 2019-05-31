@@ -127,7 +127,7 @@ Since last week there could either be a new return, payment or both.
 
 ### Unallocated advance payment
 
-This happens when a payment was made but was incorrectly not allocated to any period or liability and thus converted to an advance payment. This causes a discrepancy between the ledger and pending liabilities as payments don't count in pending liabilities.
+This happens when a payment was made but was incorrectly not allocated to any period or liability and thus converted to an advance payment. This causes a discrepancy between the ledger and pending liabilities as advance payments don't count in pending liabilities.
 
 To detect this error, check if the closing balance for a return's period is zero despite there being advance payments in that period.
 
