@@ -41,7 +41,8 @@ Narration is the most important column as it contains what type of record a row 
 ### General information
 
 - All values are correct to two decimal places.
-- PAYE and WHT tax accounts changed at some point to always have two returns in each period.
+- PAYE tax accounts changed at some point to always have two returns in each period.
+- WHT tax accounts can have more than one return in each period.
 - [Return?] amendments and revisions are always preceded by reversals.
 - Reversals can't be reversed.
 - Only one reversal per record.
