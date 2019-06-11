@@ -10,22 +10,36 @@ Commonly an advance payment would be the overflow amount if the payment is more 
 
 ### Provisional returns
 
-A provisional return is like an advance return for income tax. You make a guess at your profit for the coming year and tax based on it. Then you make quarterly payments as if you owe that money but you can adjust the amount at any time for the remaining quarters. Then at year end you have the actual profit and tax and you count what you payed and pay the balance or get a refund. Except you can't pay less than two thirds of the guess by the end of the year or you get a penalty.
+A provisional return is like an advance return for income tax. You make a guess at your profit for the coming year and tax based on it. Then you make quarterly payments as if you owe that money but you can adjust the amount at any time for the remaining quarters. You can also pay more in advance, even all four quarters at once. Then at year end you have the actual profit and tax and you count what you payed and pay the balance or get a refund. Except you can't pay less than two thirds of the guess by the end of the year or you get a penalty.
 
 **Example**:
 
 > TODO: Fix these examples
 
-| Narration                      | Debit | Credit |
-| ------------------------------ | ----- | ------ |
-| provisional return             | 150   |        |
-| payment                        |       | 150    |
-| payment                        |       | 150    |
-| revised provisional return     | 800   |        |
-| payment                        |       | 2900   |
-| reversal of provisional_return |       |        |
-| original return                | 800   |        |
-| payment                        |       | 200    |
+| Narration                         | Debit | Credit |
+| --------------------------------- | ----- | ------ |
+| provisional return Q1             | 150   |        |
+| payment                           |       | 150    |
+| payment                           |       | 150    |
+| provisional return Q2             | 150   |        |
+| provisional return Q3             | 150   |        |
+| payment                           |       | 150    |
+| provisional return Q4             | 150   |        |
+| payment                           |       | 150    |
+| reversal of provisional return Q1 |       | 150    |
+| reversal of provisional return Q2 |       | 150    |
+| reversal of provisional return Q3 |       | 150    |
+| reversal of provisional return Q4 |       | 150    |
+| reversal of payment               | 150   |        |
+| reversal of payment               | 150   |        |
+| reversal of payment               | 150   |        |
+| reversal of payment               | 150   |        |
+| original return                   | 800   |        |
+| payment                           |       | 150    |
+| payment                           |       | 150    |
+| payment                           |       | 150    |
+| payment                           |       | 150    |
+| payment                           |       | 200    |
 
 | Narration                     | Debit | Credit |
 | ----------------------------- | ----- | ------ |
@@ -36,8 +50,14 @@ A provisional return is like an advance return for income tax. You make a guess 
 | payment                       |       | 2900   |
 | revised provQ3                | 800   |        |
 | revised provQ4                | 800   |        |
-| reverse ALL prov and payments |       |        |
-| original return               | 800   |        |
+| reversal of provQ1            |       | 150    |
+| reversal of revised provQ2    |       | 800    |
+| reversal of revised provQ3    |       | 800    |
+| reversal of revised provQ4    |       | 800    |
+| reversal of payment           | 150   |        |
+| reversal of payment           | 150   |        |
+| reversal of payment           | 2900  |        |
+| original return               | 900   |        |
 | payment                       |       | 150    |
 | payment                       |       | 150    |
 | payment                       |       | 2900   |
