@@ -374,7 +374,9 @@ Since the ZRA website is prone to error, we need some kind of assurance that the
 The following are some things that should be done to determine if the output of the tool is correct.
 
 - Check if payments don't add up to what they are paying but almost do. This usually means the return was rounded up but in case that couldn't be confirmed, the user should still be made aware that something might be wrong.
-- Validate narration meta data.
+- Validate parsed narrations:
+  - Make sure the narration has a type
+  - Make sure the expected meta data for that type is present
 - Make sure closing balances exist for each period.
 - Check if PRN, assessment number or any other details are null or undefined when they shouldn't be.
 - Check if narrations use the amount column (debit or credit) expected for their type. For example, payments' amounts should be in credit and returns' amounts should be in debit.
