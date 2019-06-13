@@ -203,7 +203,16 @@ of MM/YY
 on DD/MM/YY
 ```
 
-### Payment against 'assessment penalty' or 'assessment manual liability'
+If the payment has a quarter, it should be included:
+
+```
+Payment
+(PRN:100123456789)
+of YYYYQ2
+on DD/MM/YY
+```
+
+If the payment is against 'assessment penalty' or 'assessment manual liability'
 
 ```
 Payment
