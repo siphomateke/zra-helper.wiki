@@ -18,9 +18,10 @@ In mode 1:
       2. Detect system errors (See [System errors](#System errors)). If the record that caused the system error was not the current one, find the one that was and use it one instead.
       3. Generate strings describing the change based on information from the record (See [Reason strings](#Reason strings))
 
-In mode 2, start by collecting all pending liabilities. Then, for each liability, find all the unbalanced records in the ledger and try to find matches.
+Mode 2 is pretty much identical to mode 1 except:
 
->  TODO: Explain more about mode 2
+- Change records are not limited to the last week
+- The previous pending liabilities are always zero
 
 ## Ledger parsing
 
