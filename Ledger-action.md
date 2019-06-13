@@ -318,6 +318,14 @@ MM/YY
 on DD/MM/YY
 ```
 
+### Being penalty imposed for under estimation for provisional tax
+
+```
+Under estimation
+of 2017 prov tax
+on 13/05/17
+```
+
 ### Special cases
 
 #### Original return that was incorrectly rounded up
