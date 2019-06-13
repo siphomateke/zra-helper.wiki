@@ -6,7 +6,7 @@ There should be two modes. One that finds out why pending liabilities have chang
 
 In mode 1:
 
-2. Remove closing balances and zero records since they are irrelevant.
+1. Remove closing balances and zero records since they are irrelevant.
 2. Remove records that were later reversed from the ledger. To do so, first sort by serial number and then remove all the records that are followed by matching reversal records. Then, remove the reversal records as well.
 3. Get only the transactions from within the last week or plus a day or two. This can be done by sorting by transaction date.
 4. For each difference in a pending liability type ('principal', 'interest', 'penalty') from last week
@@ -56,8 +56,6 @@ Returns:
 - won't have payments if the amount is zero.
 - can be payed in multiple installments.
 - won't necessarily be paid in full at that time.
-
-
 
 PAYE and WHT tax accounts sometimes look like this:
 
@@ -138,7 +136,7 @@ Since last week there would be a new return, advance payment and possibly some o
 
 ## Reason strings
 
-Once we have all the records that could have caused a change in pending liabilities from the last week, we can move on to actually generating the output that will be shown to the user. 
+Once we have all the records that could have caused a change in pending liabilities from the last week, we can move on to actually generating the output that will be shown to the user.
 
 For each record that caused a change, a string is generated that contains useful information about the record such as its type and when its transaction took place. The details on what the output should be for each record type is given below.
 
@@ -154,7 +152,7 @@ Generated reasons that have the same details should be merged to avoid repetitio
 Late return,
 Late payment,
 Late payment
-(PRN:100123456789) 
+(PRN:100123456789)
 of MM/YY
 on DD/MM/YY
 ```
@@ -200,7 +198,7 @@ on DD/MM/YY
 
 ```
 Payment
-(PRN:100123456789) 
+(PRN:100123456789)
 of MM/YY
 on DD/MM/YY
 ```
@@ -209,8 +207,8 @@ on DD/MM/YY
 
 ```
 Payment
-(PRN:100123456789) 
-of MM/YY 
+(PRN:100123456789)
+of MM/YY
 Assessment
 (<assessment number>)
 on DD/MM/YY
@@ -222,18 +220,16 @@ The assessment number can be retrieved from an assessment in the same period.
 
 ```
 Late payment
-(PRN:100123456789) 
+(PRN:100123456789)
 of MM/YY
 on DD/MM/YY
 ```
-
-
 
 If the late payment had an assessment number or if there was an assessment in the same period:
 
 ```
 Late payment
-(PRN:100123456789) 
+(PRN:100123456789)
 of MM/YY
 Assessment
 (<assessment number>)
@@ -244,7 +240,6 @@ on DD/MM/YY
 
 ```
 Late return
-(PRN:100123456789) 
 of MM/YY
 on DD/MM/YY
 ```
