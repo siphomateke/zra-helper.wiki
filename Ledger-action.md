@@ -380,3 +380,4 @@ The following are some things that should be done to determine if the output of 
 - Make sure closing balances exist for each period.
 - Check if PRN, assessment number or any other details are null or undefined when they shouldn't be.
 - Check if narrations use the amount column (debit or credit) expected for their type. For example, payments' amounts should be in credit and returns' amounts should be in debit.
+- One return per period except if WHT or PAYE
